@@ -1,0 +1,1082 @@
+{
+  "meta": {
+    "isDemoData": true,
+    "note": "All accounts, statistics, projects, and Opportunity Radar listings in this prototype are illustrative demo data.",
+    "seededAt": "2026-12-19T07:13:14.811Z"
+  },
+  "users": [
+    {
+      "id": "u_aarav",
+      "name": "Aarav Sharma",
+      "email": "student@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#4F46E5",
+      "initials": "AS",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Computer Science",
+      "year": "2nd Year",
+      "bio": "Full-stack builder who loves Python, Flask/Node APIs, and applied AI. Looking to trade Python fundamentals for strong UI/UX product design intuition.",
+      "skillsTeach": [
+        {
+          "name": "Python",
+          "category": "Programming",
+          "level": "Advanced",
+          "description": "Scripting, FastAPI, data structures, and automation workflows."
+        },
+        {
+          "name": "React",
+          "category": "Web Development",
+          "level": "Intermediate",
+          "description": "Modern hooks, Tailwind CSS, and component architecture."
+        },
+        {
+          "name": "Linear Algebra",
+          "category": "Mathematics",
+          "level": "Intermediate",
+          "description": "Matrix ops, eigenvalues, and intuition for ML models."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "UI/UX Design",
+          "category": "Design",
+          "level": "Beginner",
+          "goal": "Design cleaner product wireframes and Figma prototypes."
+        },
+        {
+          "name": "Public Speaking",
+          "category": "Communication",
+          "level": "Beginner",
+          "goal": "Deliver crisp hackathon pitches with confidence."
+        }
+      ],
+      "mentorEnabled": false,
+      "mentorAreas": [],
+      "mentorAvailability": "",
+      "mentorRating": null,
+      "mentorSessionsCompleted": 0,
+      "links": {
+        "github": "https://github.com/example-aarav",
+        "linkedin": "https://linkedin.com/in/example-aarav",
+        "portfolio": ""
+      },
+      "achievements": [
+        {
+          "id": "ach_1",
+          "title": "Campus Build Sprint — Top 5 Finalist (Demo)",
+          "issuer": "HIT Coding Club",
+          "date": "2026-10",
+          "type": "Hackathon"
+        },
+        {
+          "id": "ach_2",
+          "title": "Peer Python Study Circle Lead (Demo)",
+          "issuer": "UniBridge Community",
+          "date": "2026-09",
+          "type": "Leadership"
+        }
+      ],
+      "portfolioProjects": [
+        {
+          "id": "pp_1",
+          "title": "Smart Timetable Sync",
+          "description": "CLI + React utility converting PDF semester schedules into calendar alerts.",
+          "tags": [
+            "Python",
+            "React",
+            "Automation"
+          ],
+          "link": "https://github.com/example-aarav/timetable-sync"
+        }
+      ],
+      "bookmarkedOpportunityIds": [
+        "opp_1",
+        "opp_2"
+      ],
+      "createdAt": "2026-11-04T07:13:14.807Z"
+    },
+    {
+      "id": "u_meera",
+      "name": "Meera Nair",
+      "email": "meera@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#7C3AED",
+      "initials": "MN",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Information Technology",
+      "year": "3rd Year",
+      "bio": "Product designer obsessed with clean interfaces, Figma design systems, and user research. Excited to pick up Python for prototyping AI tools.",
+      "skillsTeach": [
+        {
+          "name": "UI/UX Design",
+          "category": "Design",
+          "level": "Advanced",
+          "description": "Figma auto-layout, design systems, user flows, and interactive prototyping."
+        },
+        {
+          "name": "Public Speaking",
+          "category": "Communication",
+          "level": "Intermediate",
+          "description": "Pitch decks, storytelling, and demo day presentations."
+        },
+        {
+          "name": "Video Editing",
+          "category": "Content Creation",
+          "level": "Intermediate",
+          "description": "Short product demo reels and hackathon pitch videos."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "Python",
+          "category": "Programming",
+          "level": "Beginner",
+          "goal": "Build simple scripts and understand ML notebooks."
+        },
+        {
+          "name": "Machine Learning",
+          "category": "Artificial Intelligence",
+          "level": "Beginner",
+          "goal": "Collaborate better with ML engineers on projects."
+        }
+      ],
+      "mentorEnabled": true,
+      "mentorAreas": [
+        "UI/UX Portfolios",
+        "Hackathon Pitching",
+        "Internship Prep"
+      ],
+      "mentorAvailability": "Tue & Thu · 6:00 PM – 8:00 PM",
+      "mentorRating": 4.9,
+      "mentorSessionsCompleted": 14,
+      "links": {
+        "github": "https://github.com/example-meera",
+        "linkedin": "https://linkedin.com/in/example-meera",
+        "portfolio": "https://example.com/meera-design"
+      },
+      "achievements": [
+        {
+          "id": "ach_3",
+          "title": "Best Design Award — Regional Design Jam (Demo)",
+          "issuer": "Design Guild",
+          "date": "2026-08",
+          "type": "Design"
+        }
+      ],
+      "portfolioProjects": [
+        {
+          "id": "pp_2",
+          "title": "Campus Transit Accessibility Redesign",
+          "description": "End-to-end UX case study improving shuttle route discovery for first-year students.",
+          "tags": [
+            "Figma",
+            "UX Research",
+            "Prototyping"
+          ],
+          "link": "https://example.com/transit-ux"
+        }
+      ],
+      "bookmarkedOpportunityIds": [
+        "opp_3"
+      ],
+      "createdAt": "2026-10-18T07:13:14.811Z"
+    },
+    {
+      "id": "u_rohan",
+      "name": "Rohan Kulkarni",
+      "email": "rohan@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#0284C7",
+      "initials": "RK",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Electronics & Communication",
+      "year": "4th Year",
+      "bio": "Senior student researching edge AI and IoT sensor networks. Happy to guide juniors on placements, research papers, and embedded prototypes.",
+      "skillsTeach": [
+        {
+          "name": "Machine Learning",
+          "category": "Artificial Intelligence",
+          "level": "Advanced",
+          "description": "Scikit-learn, PyTorch basics, computer vision pipelines."
+        },
+        {
+          "name": "Arduino & ESP32",
+          "category": "Electronics",
+          "level": "Advanced",
+          "description": "Sensor wiring, MQTT telemetry, and rapid IoT prototyping."
+        },
+        {
+          "name": "Python",
+          "category": "Programming",
+          "level": "Advanced",
+          "description": "Data processing with NumPy, Pandas, and OpenCV."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "Next.js",
+          "category": "Web Development",
+          "level": "Beginner",
+          "goal": "Ship clean dashboards for my research demos."
+        },
+        {
+          "name": "Technical Writing",
+          "category": "Content Creation",
+          "level": "Intermediate",
+          "goal": "Write clearer documentation and blog posts."
+        }
+      ],
+      "mentorEnabled": true,
+      "mentorAreas": [
+        "Research & Publications",
+        "Embedded/IoT Projects",
+        "Final-Year Placements",
+        "AI/ML Roadmap"
+      ],
+      "mentorAvailability": "Sat · 11:00 AM – 1:00 PM",
+      "mentorRating": 5,
+      "mentorSessionsCompleted": 21,
+      "links": {
+        "github": "https://github.com/example-rohan",
+        "linkedin": "https://linkedin.com/in/example-rohan",
+        "portfolio": ""
+      },
+      "achievements": [
+        {
+          "id": "ach_4",
+          "title": "Undergraduate Research Grant Recipient (Demo)",
+          "issuer": "Dept. of ECE",
+          "date": "2026-05",
+          "type": "Research"
+        },
+        {
+          "id": "ach_5",
+          "title": "IoT Innovation Challenge — Runner Up (Demo)",
+          "issuer": "MakerSpace Network",
+          "date": "2026-02",
+          "type": "Competition"
+        }
+      ],
+      "portfolioProjects": [
+        {
+          "id": "pp_3",
+          "title": "Low-Cost Air Quality Node",
+          "description": "Solar-powered ESP32 air monitor streaming PM2.5 readings to a live web chart.",
+          "tags": [
+            "ESP32",
+            "Python",
+            "IoT"
+          ],
+          "link": "https://github.com/example-rohan/air-node"
+        }
+      ],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-09-20T07:13:14.811Z"
+    },
+    {
+      "id": "u_ananya",
+      "name": "Ananya Verma",
+      "email": "ananya@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#059669",
+      "initials": "AV",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Computer Science",
+      "year": "4th Year",
+      "bio": "Final-year CS student specializing in distributed web backends and technical interviews. Love helping sophomores land their first internship.",
+      "skillsTeach": [
+        {
+          "name": "Node.js & Express",
+          "category": "Web Development",
+          "level": "Advanced",
+          "description": "REST APIs, authentication, SQL/NoSQL modeling, deployment."
+        },
+        {
+          "name": "Data Structures & Algorithms",
+          "category": "Programming",
+          "level": "Advanced",
+          "description": "Problem-solving patterns, mock interviews, complexity analysis."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "CAD Modeling",
+          "category": "Mechanical Skills",
+          "level": "Beginner",
+          "goal": "Design 3D enclosures for weekend hardware hacks."
+        },
+        {
+          "name": "UI/UX Design",
+          "category": "Design",
+          "level": "Beginner",
+          "goal": "Improve spacing and visual hierarchy in side projects."
+        }
+      ],
+      "mentorEnabled": true,
+      "mentorAreas": [
+        "DSA & Coding Interviews",
+        "Backend Architecture",
+        "Resume Reviews",
+        "First-Year Guidance"
+      ],
+      "mentorAvailability": "Mon & Wed · 7:00 PM – 8:30 PM",
+      "mentorRating": 4.8,
+      "mentorSessionsCompleted": 18,
+      "links": {
+        "github": "https://github.com/example-ananya",
+        "linkedin": "https://linkedin.com/in/example-ananya",
+        "portfolio": ""
+      },
+      "achievements": [
+        {
+          "id": "ach_6",
+          "title": "Women in Tech Mentorship Lead (Demo)",
+          "issuer": "Campus Tech Guild",
+          "date": "2026-07",
+          "type": "Leadership"
+        }
+      ],
+      "portfolioProjects": [],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-08-31T07:13:14.811Z"
+    },
+    {
+      "id": "u_kabir",
+      "name": "Kabir Deshmukh",
+      "email": "kabir@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#D97706",
+      "initials": "KD",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Mechanical Engineering",
+      "year": "3rd Year",
+      "bio": "CAD designer and robotics tinkerer exploring how software meets physical machines. Looking to learn Python and web dashboards.",
+      "skillsTeach": [
+        {
+          "name": "CAD Modeling",
+          "category": "Mechanical Skills",
+          "level": "Advanced",
+          "description": "SolidWorks, Fusion 360, 3D printing tolerances, assembly motion."
+        },
+        {
+          "name": "Probability & Statistics",
+          "category": "Mathematics",
+          "level": "Intermediate",
+          "description": "Distributions, hypothesis testing, and applied engineering stats."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "Python",
+          "category": "Programming",
+          "level": "Beginner",
+          "goal": "Automate simulation post-processing."
+        },
+        {
+          "name": "Arduino & ESP32",
+          "category": "Electronics",
+          "level": "Intermediate",
+          "goal": "Wire motor drivers cleanly."
+        }
+      ],
+      "mentorEnabled": true,
+      "mentorAreas": [
+        "CAD & 3D Printing",
+        "Club Recruitment Tips",
+        "Balancing Academics & Builds"
+      ],
+      "mentorAvailability": "Fri · 4:30 PM – 6:30 PM",
+      "mentorRating": 4.7,
+      "mentorSessionsCompleted": 7,
+      "links": {
+        "github": "",
+        "linkedin": "https://linkedin.com/in/example-kabir",
+        "portfolio": ""
+      },
+      "achievements": [],
+      "portfolioProjects": [],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-11-09T07:13:14.811Z"
+    },
+    {
+      "id": "u_priya",
+      "name": "Priya Iyer",
+      "email": "priya@unibridge.demo",
+      "passwordHash": "5730131f4c32eb090ff3a221f71ed498:4b8620ed0af73dbfeacfd6d13a000e6454bed95077be99dcab50faa9689f19763369e1cb79a1424bb15cf50bfb2f2734a5cb074005348e454746dbf36cfd51e9",
+      "role": "student",
+      "avatarColor": "#E11D48",
+      "initials": "PI",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Data Science",
+      "year": "1st Year",
+      "bio": "Curious freshman eager to explore web development, join a beginner-friendly hackathon team, and learn from seniors.",
+      "skillsTeach": [
+        {
+          "name": "Content Writing",
+          "category": "Content Creation",
+          "level": "Intermediate",
+          "description": "README docs, blog articles, crisp presentation scripts."
+        },
+        {
+          "name": "Canva & Visuals",
+          "category": "Design",
+          "level": "Intermediate",
+          "description": "Event posters, slide decks, and social launch graphics."
+        }
+      ],
+      "skillsLearn": [
+        {
+          "name": "React",
+          "category": "Web Development",
+          "level": "Beginner",
+          "goal": "Build my first interactive portfolio website."
+        },
+        {
+          "name": "Data Structures & Algorithms",
+          "category": "Programming",
+          "level": "Beginner",
+          "goal": "Prepare comfortably for second-year coding rounds."
+        }
+      ],
+      "mentorEnabled": false,
+      "mentorAreas": [],
+      "mentorAvailability": "",
+      "mentorRating": null,
+      "mentorSessionsCompleted": 0,
+      "links": {
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "achievements": [],
+      "portfolioProjects": [],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-12-07T07:13:14.811Z"
+    },
+    {
+      "id": "u_admin",
+      "name": "Campus Admin (Demo)",
+      "email": "admin@unibridge.demo",
+      "passwordHash": "c9c72e2f59cea19ed008542d24ad5d3e:da3b414130b497e911b02274678e060bb59df67aa3034a06872a261642282bdca89a09c0d33f5e94d45a754c0e3d4cdeef27338b09ae8675ea50b2576211fb7d",
+      "role": "admin",
+      "avatarColor": "#1E1B4B",
+      "initials": "UA",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Student Affairs & Innovation Cell",
+      "year": "Staff / Admin",
+      "bio": "Demo administrator account for curating and managing Opportunity Radar listings on UniBridge.",
+      "skillsTeach": [
+        {
+          "name": "Community Building",
+          "category": "Other Skills",
+          "level": "Advanced",
+          "description": "Campus club operations and event coordination."
+        }
+      ],
+      "skillsLearn": [],
+      "mentorEnabled": false,
+      "mentorAreas": [],
+      "mentorAvailability": "",
+      "mentorRating": null,
+      "mentorSessionsCompleted": 0,
+      "links": {
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "achievements": [],
+      "portfolioProjects": [],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-08-21T07:13:14.811Z"
+    },
+    {
+      "id": "u_932ad343d1b8",
+      "name": "mochi",
+      "email": "25331@mvgrce.edu.in",
+      "passwordHash": "c268300b6a3a05001ab3dfbc6f498ec5:e836678cad16c88957a2a24aff3f8e2d5222c3c806b8e25b47ce56e0a9ae84a86667b74d9859a64b329d585a6d74ccb2c1ebfd675fd0eab3e3563b2f7960a774",
+      "role": "student",
+      "avatarColor": "#4F46E5",
+      "initials": "M",
+      "college": "Horizon Institute of Technology (Demo)",
+      "branch": "Computer Science",
+      "year": "2nd Year",
+      "bio": "Excited to exchange skills, find project teammates, and grow on UniBridge.",
+      "skillsTeach": [],
+      "skillsLearn": [],
+      "mentorEnabled": false,
+      "mentorAreas": [],
+      "mentorAvailability": "",
+      "mentorRating": null,
+      "mentorSessionsCompleted": 0,
+      "links": {
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "achievements": [],
+      "portfolioProjects": [],
+      "bookmarkedOpportunityIds": [],
+      "createdAt": "2026-12-19T07:16:56.748Z"
+    }
+  ],
+  "skillSwaps": [
+    {
+      "id": "ss_1",
+      "fromUserId": "u_aarav",
+      "toUserId": "u_meera",
+      "teachSkill": "Python",
+      "learnSkill": "UI/UX Design",
+      "category": "Design",
+      "message": "Hey Meera! I saw you want to learn Python. Happy to walk through basics & mini-projects if you could mentor me on Figma auto-layout and UX flows.",
+      "status": "active",
+      "session": {
+        "date": "2026-12-21",
+        "time": "18:00",
+        "mode": "Online (Google Meet)",
+        "locationOrLink": "https://meet.example.com/unibridge-demo-1",
+        "notes": "Bring a sample screen wireframe + install Python 3.12."
+      },
+      "createdAt": "2026-12-15T07:13:14.811Z",
+      "updatedAt": "2026-12-17T07:13:14.811Z"
+    },
+    {
+      "id": "ss_2",
+      "fromUserId": "u_priya",
+      "toUserId": "u_aarav",
+      "teachSkill": "Content Writing",
+      "learnSkill": "React",
+      "category": "Web Development",
+      "message": "Hi Aarav! I can help polish your hackathon pitch script and project README if you could teach me React components and props.",
+      "status": "pending",
+      "session": null,
+      "createdAt": "2026-12-18T07:13:14.811Z",
+      "updatedAt": "2026-12-18T07:13:14.811Z"
+    },
+    {
+      "id": "ss_3",
+      "fromUserId": "u_rohan",
+      "toUserId": "u_ananya",
+      "teachSkill": "Machine Learning",
+      "learnSkill": "Node.js & Express",
+      "category": "Web Development",
+      "message": "Let’s trade an ML pipeline walkthrough for Express REST API best practices!",
+      "status": "completed",
+      "session": {
+        "date": "2026-12-11",
+        "time": "19:30",
+        "mode": "Library Study Pod B",
+        "locationOrLink": "Central Library, 2nd Floor",
+        "notes": "Completed two 60-min peer sessions. Super helpful!"
+      },
+      "createdAt": "2026-12-04T07:13:14.811Z",
+      "updatedAt": "2026-12-12T07:13:14.811Z"
+    },
+    {
+      "id": "ss_4",
+      "fromUserId": "u_kabir",
+      "toUserId": "u_aarav",
+      "teachSkill": "CAD Modeling",
+      "learnSkill": "Python",
+      "category": "Programming",
+      "message": "Want to learn Python scripting for engineering plots in exchange for a hands-on Fusion 360 crash course.",
+      "status": "completed",
+      "session": {
+        "date": "2026-12-07",
+        "time": "16:00",
+        "mode": "MakerSpace Lab",
+        "locationOrLink": "Innovation Block, Room 104",
+        "notes": "Built a bracket enclosure + automated CSV plot."
+      },
+      "createdAt": "2026-11-29T07:13:14.811Z",
+      "updatedAt": "2026-12-08T07:13:14.811Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "title": "AI-Based Waste Management System",
+      "description": "A smart campus sustainability app that uses computer vision to classify recyclable vs. compostable waste at hostel bins, visualizes pickup schedules, and rewards green dorms with monthly impact leaderboards.",
+      "category": "Artificial Intelligence",
+      "type": "Hackathon",
+      "ownerId": "u_aarav",
+      "requiredSkills": [
+        "Python",
+        "Machine Learning",
+        "Web Development",
+        "UI/UX Design"
+      ],
+      "rolesNeeded": [
+        {
+          "role": "Developer (ML / Backend)",
+          "count": 2
+        },
+        {
+          "role": "UI/UX Designer",
+          "count": 1
+        }
+      ],
+      "teammatesRequired": 3,
+      "currentMembers": [
+        "u_aarav"
+      ],
+      "status": "open",
+      "timeline": "4 Weeks · Upcoming Sprint",
+      "isFeatured": true,
+      "requests": [
+        {
+          "id": "preq_1",
+          "userId": "u_meera",
+          "role": "UI/UX Designer",
+          "message": "Love the sustainability angle! I can design the mobile scanning flow and dashboard in Figma.",
+          "status": "pending",
+          "createdAt": "2026-12-18T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-16T07:13:14.811Z"
+    },
+    {
+      "id": "proj_2",
+      "title": "Campus Study Pod Finder",
+      "description": "Real-time crowd-sourced web map showing quiet library seats, open discussion rooms, and socket availability across campus buildings.",
+      "category": "Web Development",
+      "type": "College Project",
+      "ownerId": "u_ananya",
+      "requiredSkills": [
+        "React",
+        "Node.js & Express",
+        "UI/UX Design"
+      ],
+      "rolesNeeded": [
+        {
+          "role": "Frontend Developer",
+          "count": 1
+        },
+        {
+          "role": "Data Contributor / QA",
+          "count": 1
+        }
+      ],
+      "teammatesRequired": 2,
+      "currentMembers": [
+        "u_ananya",
+        "u_priya"
+      ],
+      "status": "open",
+      "timeline": "Semester Project (8 Weeks)",
+      "isFeatured": false,
+      "requests": [],
+      "createdAt": "2026-12-13T07:13:14.811Z"
+    },
+    {
+      "id": "proj_3",
+      "title": "Solar-Powered Acoustic Wildlife Sensor",
+      "description": "Research prototype capturing campus biodiversity audio clips on ESP32 nodes and classifying bird species offline with a tiny quantized model.",
+      "category": "Electronics",
+      "type": "Research",
+      "ownerId": "u_rohan",
+      "requiredSkills": [
+        "Arduino & ESP32",
+        "CAD Modeling",
+        "Machine Learning"
+      ],
+      "rolesNeeded": [
+        {
+          "role": "Mechanical / Enclosure Designer",
+          "count": 1
+        },
+        {
+          "role": "Edge ML Engineer",
+          "count": 1
+        }
+      ],
+      "teammatesRequired": 2,
+      "currentMembers": [
+        "u_rohan"
+      ],
+      "status": "open",
+      "timeline": "3 Months · Lab Grant",
+      "isFeatured": true,
+      "requests": [],
+      "createdAt": "2026-12-10T07:13:14.811Z"
+    },
+    {
+      "id": "proj_4",
+      "title": "PeerNote — Shared Lecture Summaries",
+      "description": "Lightweight startup MVP allowing student study circles to organize structured, verified-by-peers revision sheets and practice flashcards.",
+      "category": "Product & Startup",
+      "type": "Startup",
+      "ownerId": "u_meera",
+      "requiredSkills": [
+        "React",
+        "Content Writing",
+        "Python"
+      ],
+      "rolesNeeded": [
+        {
+          "role": "Full-Stack Developer",
+          "count": 2
+        },
+        {
+          "role": "Growth & Content Lead",
+          "count": 1
+        }
+      ],
+      "teammatesRequired": 3,
+      "currentMembers": [
+        "u_meera",
+        "u_aarav",
+        "u_priya"
+      ],
+      "status": "completed",
+      "timeline": "MVP Shipped (Demo)",
+      "isFeatured": false,
+      "requests": [],
+      "createdAt": "2026-11-21T07:13:14.811Z"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp_1",
+      "title": "EcoHack Campus Sprint (Demo Listing)",
+      "description": "48-hour interdisciplinary hackathon focused on climate tech, campus sustainability, and smart mobility prototypes.",
+      "category": "Hackathons",
+      "organizer": "UniBridge Demo Organizers",
+      "deadline": "2026-12-31",
+      "eligibility": "Open to all undergraduate & postgraduate students (teams of 2–4).",
+      "mode": "Offline · Main Auditorium",
+      "location": "Main Innovation Auditorium",
+      "link": "https://example.com/ecohack-demo",
+      "isFeatured": true,
+      "isDemoListing": true,
+      "tags": [
+        "Sustainability",
+        "Teams",
+        "Beginner Friendly"
+      ],
+      "createdAt": "2026-12-17T07:13:14.811Z"
+    },
+    {
+      "id": "opp_2",
+      "title": "Summer Software Engineering Fellowship (Demo Listing)",
+      "description": "Illustrative 10-week product engineering internship posting demonstrating how UniBridge aggregates stipend & deadline details.",
+      "category": "Internships",
+      "organizer": "Northstar Labs (Fictional Demo)",
+      "deadline": "2027-01-09",
+      "eligibility": "2nd & 3rd year CS/IT/ECE students with basic web or Python experience.",
+      "mode": "Hybrid",
+      "location": "Bengaluru / Remote",
+      "link": "https://example.com/fellowship-demo",
+      "isFeatured": true,
+      "isDemoListing": true,
+      "tags": [
+        "Software",
+        "Internship",
+        "Mentored"
+      ],
+      "createdAt": "2026-12-15T07:13:14.811Z"
+    },
+    {
+      "id": "opp_3",
+      "title": "Figma Design Systems Hands-On Workshop (Demo Listing)",
+      "description": "Practical 2-hour student-led session covering color tokens, auto-layout, responsive components, and accessibility checks.",
+      "category": "Workshops",
+      "organizer": "Campus Design Guild (Demo)",
+      "deadline": "2026-12-24",
+      "eligibility": "Open to all branches — bring a laptop with Figma installed.",
+      "mode": "Offline · Design Studio 204",
+      "location": "Design Studio 204",
+      "link": "https://example.com/figma-workshop-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "UI/UX",
+        "Figma",
+        "Hands-On"
+      ],
+      "createdAt": "2026-12-18T07:13:14.811Z"
+    },
+    {
+      "id": "opp_4",
+      "title": "Algorithmic Problem-Solving Contest (Demo Listing)",
+      "description": "Monthly 90-minute coding round with editorial walkthroughs right after the contest to help juniors learn faster.",
+      "category": "Coding Competitions",
+      "organizer": "HIT Competitive Guild (Demo)",
+      "deadline": "2026-12-28",
+      "eligibility": "Individual participation. Separate beginner & open leaderboards.",
+      "mode": "Online",
+      "location": "Online Judge Portal",
+      "link": "https://example.com/coding-contest-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "DSA",
+        "Algorithms",
+        "Editorial"
+      ],
+      "createdAt": "2026-12-16T07:13:14.811Z"
+    },
+    {
+      "id": "opp_5",
+      "title": "Undergraduate AI Research Assistantship (Demo Listing)",
+      "description": "Sample faculty-lab research opening focused on lightweight NLP evaluation for regional language study aids.",
+      "category": "Research Opportunities",
+      "organizer": "AI & Systems Lab (Demo)",
+      "deadline": "2027-01-18",
+      "eligibility": "3rd & 4th year students familiar with Python and PyTorch fundamentals.",
+      "mode": "On-Campus Lab",
+      "location": "Research Wing, Block C",
+      "link": "https://example.com/ai-research-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "Research",
+        "NLP",
+        "Python"
+      ],
+      "createdAt": "2026-12-13T07:13:14.811Z"
+    },
+    {
+      "id": "opp_6",
+      "title": "Open Makers Merit Scholarship (Demo Listing)",
+      "description": "Placeholder scholarship card showing eligibility criteria, timeline reminders, and application bookmarking.",
+      "category": "Scholarships",
+      "organizer": "Community STEM Foundation (Demo)",
+      "deadline": "2027-01-26",
+      "eligibility": "Students demonstrating open-source contributions or peer teaching.",
+      "mode": "Online Application",
+      "location": "Remote",
+      "link": "https://example.com/scholarship-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "Scholarship",
+        "Open Source"
+      ],
+      "createdAt": "2026-12-12T07:13:14.811Z"
+    },
+    {
+      "id": "opp_7",
+      "title": "Intro to Practical Cloud Deployments (Demo Listing)",
+      "description": "Self-paced 4-week curated learning track covering Docker basics, CI pipelines, and deploying student side projects.",
+      "category": "Online Courses",
+      "organizer": "Open Dev Academy (Demo)",
+      "deadline": "2027-02-17",
+      "eligibility": "Open to all students.",
+      "mode": "Online · Self-Paced",
+      "location": "Online",
+      "link": "https://example.com/cloud-course-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "Self-Paced"
+      ],
+      "createdAt": "2026-12-09T07:13:14.811Z"
+    },
+    {
+      "id": "opp_8",
+      "title": "Annual Tech Symposium & Poster Showcase (Demo Listing)",
+      "description": "Campus-wide demo fair where student teams present prototypes to alumni, faculty, and peer clubs.",
+      "category": "Technical Events",
+      "organizer": "Student Innovation Council (Demo)",
+      "deadline": "2027-01-04",
+      "eligibility": "Any student team with a working prototype or research poster.",
+      "mode": "Offline · Central Quad",
+      "location": "Central Exhibition Hall",
+      "link": "https://example.com/symposium-demo",
+      "isFeatured": true,
+      "isDemoListing": true,
+      "tags": [
+        "Demo Day",
+        "Networking"
+      ],
+      "createdAt": "2026-12-17T07:13:14.811Z"
+    },
+    {
+      "id": "opp_9",
+      "title": "Club Orientation & Build Mixer (Demo Listing)",
+      "description": "Meet robotics, design, coding, and entrepreneurship clubs in one evening to find your campus community.",
+      "category": "College Events",
+      "organizer": "Student Affairs Office (Demo)",
+      "deadline": "2026-12-22",
+      "eligibility": "Especially welcoming to 1st & 2nd year students.",
+      "mode": "Offline · Amphitheatre",
+      "location": "Campus Amphitheatre",
+      "link": "https://example.com/mixer-demo",
+      "isFeatured": false,
+      "isDemoListing": true,
+      "tags": [
+        "Freshers",
+        "Community",
+        "Clubs"
+      ],
+      "createdAt": "2026-12-18T07:13:14.811Z"
+    }
+  ],
+  "mentorships": [
+    {
+      "id": "m_1",
+      "mentorId": "u_rohan",
+      "menteeId": "u_aarav",
+      "topic": "Getting started with undergraduate AI/ML research",
+      "message": "Hi Rohan! Would love 30 mins of guidance on how you approached professors and scoped your first research prototype.",
+      "preferredTime": "Sat 11:30 AM",
+      "status": "active",
+      "scheduledAt": "2026-12-22 11:30",
+      "mentorNotes": "Bring 2 papers or problems you find genuinely interesting.",
+      "createdAt": "2026-12-16T07:13:14.811Z"
+    },
+    {
+      "id": "m_2",
+      "mentorId": "u_ananya",
+      "menteeId": "u_priya",
+      "topic": "First-year roadmap for internships & DSA",
+      "message": "I feel overwhelmed by everything to learn in 1st year. Could you help me plan a calm semester roadmap?",
+      "preferredTime": "Mon 7:00 PM",
+      "status": "pending",
+      "scheduledAt": null,
+      "mentorNotes": "",
+      "createdAt": "2026-12-18T07:13:14.811Z"
+    }
+  ],
+  "qa": [
+    {
+      "id": "qa_1",
+      "authorId": "u_priya",
+      "title": "How early should first-year students start building hackathon projects?",
+      "body": "I only know basic HTML/CSS and Python syntax. Is it too early to join a campus hackathon team or should I wait until 2nd year?",
+      "tag": "Hackathons",
+      "upvotes": [
+        "u_aarav",
+        "u_meera",
+        "u_rohan"
+      ],
+      "answers": [
+        {
+          "id": "ans_1",
+          "authorId": "u_meera",
+          "body": "Definitely join now! Teams always need storytelling, research, slides, UI planning, and testing. You learn 10× more in one weekend than months of passive tutorials.",
+          "createdAt": "2026-12-17T07:13:14.811Z"
+        },
+        {
+          "id": "ans_2",
+          "authorId": "u_ananya",
+          "body": "Start by teaming up with one sophomore or senior on UniBridge’s Find Your Teammate page—ask to own one small slice like the landing page or pitch deck.",
+          "createdAt": "2026-12-18T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-16T07:13:14.811Z"
+    },
+    {
+      "id": "qa_2",
+      "authorId": "u_aarav",
+      "title": "Best way to balance lab submissions with internship preparation?",
+      "body": "Mid-sems always break my DSA streak. How do seniors structure their weekly hours?",
+      "tag": "Academics & Career",
+      "upvotes": [
+        "u_kabir",
+        "u_priya"
+      ],
+      "answers": [
+        {
+          "id": "ans_3",
+          "authorId": "u_rohan",
+          "body": "Batch prep into 45-minute morning blocks before classes rather than late nights after labs. Even 1 solid problem + 20 mins of project work beats cramming.",
+          "createdAt": "2026-12-15T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-14T07:13:14.811Z"
+    }
+  ],
+  "helpRequests": [
+    {
+      "id": "hr_1",
+      "authorId": "u_priya",
+      "title": "Need help setting up Git SSH keys on campus Wi-Fi",
+      "description": "My `git push` hangs with port 22 timeout on hostel Wi-Fi. Anyone know the HTTPS or port 443 workaround?",
+      "category": "Tech Support",
+      "urgency": "Normal",
+      "location": "Hostel Block B / Online",
+      "status": "open",
+      "upvotes": [
+        "u_aarav"
+      ],
+      "offers": [
+        {
+          "id": "off_1",
+          "authorId": "u_ananya",
+          "message": "Switch SSH config to `ssh.github.com` port 443 or use a Personal Access Token over HTTPS. Happy to sit for 5 mins at the library after 5 PM to fix it together!",
+          "createdAt": "2026-12-18T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-18T07:13:14.811Z"
+    },
+    {
+      "id": "hr_2",
+      "authorId": "u_kabir",
+      "title": "Looking to borrow a multimeter for Friday afternoon lab demo",
+      "description": "Our club multimeter fuse blew during testing. Need a reliable unit for 2 hours in MakerSpace Lab before 4 PM.",
+      "category": "Labs & Equipment",
+      "urgency": "Urgent",
+      "location": "Innovation Block, MakerSpace",
+      "status": "open",
+      "upvotes": [
+        "u_rohan"
+      ],
+      "offers": [
+        {
+          "id": "off_2",
+          "authorId": "u_rohan",
+          "message": "I have a spare digital multimeter in my locker (ECE Lab 2). Ping me at 1:45 PM!",
+          "createdAt": "2026-12-19T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-18T07:13:14.811Z"
+    },
+    {
+      "id": "hr_3",
+      "authorId": "u_meera",
+      "title": "Found blue Hydro Flask bottle near Lecture Hall 3",
+      "description": "Left on the back row after the 11 AM Data Structures lecture. Drop a message describing the sticker on it to claim.",
+      "category": "Lost & Found",
+      "urgency": "Low",
+      "location": "Academic Block A, LH-3",
+      "status": "open",
+      "upvotes": [
+        "u_priya",
+        "u_kabir"
+      ],
+      "offers": [],
+      "createdAt": "2026-12-17T07:13:14.811Z"
+    },
+    {
+      "id": "hr_4",
+      "authorId": "u_aarav",
+      "title": "Notes exchange for Discrete Mathematics Unit 3 (Graph Theory)",
+      "description": "Missed Tuesday’s lecture due to a fever. Looking for clean handwritten or PDF notes on planar graphs and Euler paths.",
+      "category": "Academics",
+      "urgency": "Normal",
+      "location": "Online / PDF",
+      "status": "resolved",
+      "upvotes": [
+        "u_priya",
+        "u_meera"
+      ],
+      "offers": [
+        {
+          "id": "off_3",
+          "authorId": "u_kabir",
+          "message": "Shared the annotated Unit 3 summary sheet + 5 solved past questions. Get well soon!",
+          "createdAt": "2026-12-14T07:13:14.811Z"
+        }
+      ],
+      "createdAt": "2026-12-13T07:13:14.811Z"
+    }
+  ]
+}
